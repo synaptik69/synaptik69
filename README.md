@@ -114,7 +114,6 @@ A blockchain monitoring and notification platform that delivers real-time wallet
 
 I'm always interested in discussing challenging engineering problems, emerging technologies, AI innovation, blockchain development, and open-source collaboration.
 
-- **LinkedIn:** https://www.linkedin.com/in/rotsen-merecido-6688a91a5/
 - **GitHub:** https://github.com/synaptik69
 - **Repositories:** https://github.com/synaptik69?tab=repositories
 
